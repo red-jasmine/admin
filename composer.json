@@ -16,9 +16,9 @@
         }
     ],
     "require": {
-        "red-jasmine/support": "1.0.x-dev",
-        "red-jasmine/user-core": "1.0.x-dev",
-        "red-jasmine/permission": "1.0.x-dev"
+        "red-jasmine/support": "^1.0",
+        "red-jasmine/user-core": "^1.0",
+        "red-jasmine/permission": "^1.0"
     },
     "require-dev": {
 
@@ -63,6 +63,5 @@
             "dev-develop": "1.0.x-dev"
         }
     },
-    "minimum-stability": "dev",
     "prefer-stable": true
 }
