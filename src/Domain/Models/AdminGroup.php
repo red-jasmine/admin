@@ -8,5 +8,6 @@ use RedJasmine\Support\Presets\Category\Domain\Models\BaseCategoryModel;
 
 class AdminGroup extends BaseCategoryModel
 {
+
     use HasRoles;
 }
